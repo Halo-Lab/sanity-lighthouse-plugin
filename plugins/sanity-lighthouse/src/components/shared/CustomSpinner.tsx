@@ -1,5 +1,5 @@
 import {Card, Text, Flex, Spinner} from '@sanity/ui'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 export const CustomSpinner = ({text = 'Loading some content…'}: {text?: string}) => {
   return (

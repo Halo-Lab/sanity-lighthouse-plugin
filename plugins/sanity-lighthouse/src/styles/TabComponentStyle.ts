@@ -1,4 +1,4 @@
-import styled, {keyframes} from 'styled-components'
+import {styled, keyframes} from 'styled-components'
 import {ButtonResetAll} from './PageSpeedInsightsGuiStyles'
 
 const fadeIn = keyframes`
@@ -52,7 +52,7 @@ export const TabContainer = styled.div`
   border-bottom: 1px solid #e4e6e8;
 `
 
-export const TabButton = styled.button`
+export const TabButton = styled.button<{active: boolean}>`
   display: flex;
   align-items: center;
   gap: 0.25rem;
@@ -82,7 +82,7 @@ export const TabLine = styled.span`
   border-radius: 5px 5px 0 0;
   width: 100%;
 `
-export const TabContent = styled.div`
+export const TabContent = styled.div<{active: boolean}>`
   display: ${({active}: {active: boolean}) => (active ? 'flex' : 'none')};
   animation: ${fadeIn} 0.5s ease-in-out;
   flex-direction: column;

@@ -1,6 +1,6 @@
-import styled, {keyframes} from 'styled-components'
+import {styled, keyframes} from 'styled-components'
 
-export const LoadingWrapper = styled.div`
+export const LoadingWrapper = styled.div<{active: boolean}>`
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -24,7 +24,7 @@ export const BounceAnimation = keyframes`
   }
 `
 
-export const Dot = styled.div`
+export const Dot = styled.div<{delay: string}>`
   background-color: black;
   border-radius: 50%;
   width: 0.2rem;

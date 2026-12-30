@@ -1,4 +1,4 @@
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 export const Container = styled.div`
   display: flex;
@@ -24,7 +24,7 @@ export const Container = styled.div`
     background: #ebebeb;
   }
 `
-export const CustomButton = styled.button`
+export const CustomButton = styled.button<{disabled: boolean}>`
   display: flex;
   width: 24px;
   height: 24px;
@@ -55,7 +55,7 @@ export const CustomButton = styled.button`
   }
 `
 
-export const Item = styled.div`
+export const Item = styled.div<{active: boolean}>`
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -91,7 +91,7 @@ export const LinkText = styled.h3`
   margin: 0;
 `
 
-export const BadgeComponent = styled.div`
+export const BadgeComponent = styled.div<{tone: any}>`
   display: flex;
   align-items: center;
   border: 1px solid ${({tone}: {tone: any}) => tone};

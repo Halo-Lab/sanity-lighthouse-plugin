@@ -1,4 +1,4 @@
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 export const TitleSection = styled.h2`
   font-weight: 600;

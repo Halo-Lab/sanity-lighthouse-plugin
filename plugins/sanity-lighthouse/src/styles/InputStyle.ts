@@ -1,4 +1,4 @@
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 export const ButtonAddPage = styled.button`
   cursor: pointer;
@@ -28,7 +28,7 @@ export const ButtonAddPage = styled.button`
     background: ${({disabled}) => (disabled ? '#DFDFE3' : '#250ba3')};
   }
 `
-export const InputIcon = styled.div`
+export const InputIcon = styled.div<{error: any}>`
   position: absolute;
   top: 50%;
   left: 5%;
@@ -68,7 +68,7 @@ export const CheckboxLabel = styled.label`
   text-transform: capitalize;
   color: #3e3e3e;
 `
-export const CheckboxIconContainer = styled.div`
+export const CheckboxIconContainer = styled.div<{checked: boolean}>`
   position: relative;
   width: 20px;
   height: 20px;
@@ -100,7 +100,7 @@ export const CheckboxIconContainer = styled.div`
   `}
 `
 
-export const CustomInput = styled.input`
+export const CustomInput = styled.input<{error: any}>`
   width: 100%;
   border: 1px solid ${({error}: {error: any}) => (error ? '#EF3340' : '#c9c9c9')};
   border-radius: 4px;
