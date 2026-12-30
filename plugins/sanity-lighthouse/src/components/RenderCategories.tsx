@@ -1,4 +1,4 @@
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 import PieChartComponent from './shared/PieChartComponent'
 
 const PieContainer = styled.div`

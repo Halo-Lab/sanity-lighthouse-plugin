@@ -1,6 +1,6 @@
 import {useCallback} from 'react'
 import {Grid, Flex, Text, Tooltip, Box} from '@sanity/ui'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 const Link = styled.a`
   text-decoration: underline;

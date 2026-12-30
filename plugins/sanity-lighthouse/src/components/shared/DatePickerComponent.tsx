@@ -16,16 +16,18 @@ export const DatePickerComponent = ({value, onChange, markDateList}: DatePickerP
       <DateRangePicker
         onChange={onChange}
         value={value}
-        tileClassName={({date}: {date: Date}) => {
-          const classesList: string[] = []
+        calendarProps={{
+          className: 'calendar',
+          tileClassName: ({date}: {date: Date}) => {
+            const classesList: string[] = []
 
-          if (markDateList.find((x: string) => x === formatDate(date).split(',')[0])) {
-            classesList.push('doted')
-          }
-          classesList.push('titleStyle')
-          return classesList
+            if (markDateList.find((x: string) => x === formatDate(date).split(',')[0])) {
+              classesList.push('doted')
+            }
+            classesList.push('titleStyle')
+            return classesList
+          },
         }}
-        calendarClassName={'calendar'}
         clearIcon={value ? undefined : null}
         calendarIcon={CalendarIcon}
         className={'calendarContainer'}
